@@ -44,3 +44,19 @@ a {
 	margin-inline-start: 0;
 	margin-bottom: 0;
 }
+
+a {
+	grid-area: main;
+	left: 0;
+	place-items: center;
+	align-items: start;
+	top: 0;
+}
+
+a {
+	display: block;
+	inset: 0;
+	bottom: 10px;
+	margin: 0;
+	z-index: 1;
+}
