@@ -48,6 +48,26 @@ a {
 
 Some at-rules, like [control](https://sass-lang.com/documentation/file.SASS_REFERENCE.html#control_directives__expressions) and [function](https://sass-lang.com/documentation/file.SASS_REFERENCE.html#function_directives) directives in Sass, are ignored. It means rules won't touch content inside these at-rules, as doing so could change or break functionality.
 
+### Sass logic
+
+Sass variables, properties with interpolation in their name, and at-rules like `@if`, `@each`, `@include`, or `@content` stay in place, because moving code across them could break it.
+Everything between them is sorted separately:
+
+```scss
+a {
+	/* 'color' and 'top' will be sorted as a single group. 'width' and 'left' will be sorted as a second group. */
+	color: red;
+	top: 0;
+	$size: 10px;
+	width: $size;
+	left: 0;
+}
+```
+
+If these nodes are listed in `order`, including with `at-rules` keyword, it moves them as any other node.
+
+Nested rules and other at-rules could be moved, even if they change an outer Sass variable.
+
 ### CSS-in-JS
 
 To avoid breaking the logic if the rule has a template literal interpolation, properties will be sorted only among neighbouring properties before or after the interpolation:

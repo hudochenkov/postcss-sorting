@@ -1,4 +1,5 @@
 import { validateOptions } from './lib/validateOptions.js';
+import { isSassLogic } from './lib/isSassLogic.js';
 import { isString } from './lib/isString.js';
 import { getContainingNode } from './lib/getContainingNode.js';
 import { sortNode } from './lib/order/sortNode.js';
@@ -76,4 +77,4 @@ function plugin(css, opts) {
 }
 
 /** These are not a public API, and could be removed at any point */
-export { sortNode, sortNodeProperties }; // eslint-disable-line unicorn/prefer-export-from
+export { isSassLogic, sortNode, sortNodeProperties }; // eslint-disable-line unicorn/prefer-export-from

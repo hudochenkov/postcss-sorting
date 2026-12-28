@@ -1,7 +1,7 @@
 a {
+	$width: 5px;
 	--height: 10px;
 	display: none;
-	$width: 5px;
 }
 
 a {
@@ -10,11 +10,11 @@ a {
 }
 
 a {
-	display: none;
 	$width: 5px;
+	display: none;
 }
 
 a {
-	--height: 10px;
 	$width: 5px;
+	--height: 10px;
 }

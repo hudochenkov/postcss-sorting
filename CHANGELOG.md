@@ -2,6 +2,10 @@
 All notable changes to this project will be documented in this file.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+* Sass variables, properties with interpolation, `@if`, `@include`, `@content`, etc. stay in place, and nothing is moved across them, unless they are listed in `order`. See [Sass logic](README.md#sass-logic) in the readme
+
 ## 11.0.0
 
 * Updated shorthand data with new properties, and fixed some incorrect shorthands
