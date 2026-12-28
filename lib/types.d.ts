@@ -105,6 +105,7 @@ export type ExpectedPropertiesOrder = Record<string, PropertyOrderData>;
 
 type PropertyDataBase = {
 	unprefixedName: string;
+	hasVendorPrefix: boolean;
 	orderData: PropertyOrderData | undefined;
 	initialIndex: number;
 	unspecifiedPropertiesPosition: UnspecifiedPropertiesPositionOption;
@@ -112,7 +113,6 @@ type PropertyDataBase = {
 
 export type DeclarationData = PropertyDataBase & {
 	name: string;
-	hasVendorPrefix: boolean;
 	node: Declaration;
 };
 
