@@ -5,6 +5,7 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 ## Unreleased
 
 * Fixed `properties-order`: prefixed properties weren't placed before the unprefixed one if one of them had a comment
+* Fixed `properties-order`: with `alphabetical` order or `bottomAlphabetical` unspecified properties position, a shorthand could be placed after its longhand if another property was alphabetically between them. E. g. `place-items` after `align-items` with `grid-area` in the same rule
 
 ## 11.0.0
 
