@@ -40,6 +40,8 @@ export type PluginOptions = {
 type SortingFields = {
 	position: number;
 	initialIndex: number;
+	/** Assigned right before sorting */
+	group?: number;
 };
 
 /** postcss-less sets `variable` on at-variables like `@var: value` */

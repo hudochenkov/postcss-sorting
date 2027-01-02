@@ -6,6 +6,7 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 * Fixed `properties-order`: prefixed properties weren't placed before the unprefixed one if one of them had a comment
 * Fixed `properties-order`: with `alphabetical` order or `bottomAlphabetical` unspecified properties position, a shorthand could be placed after its longhand if another property was alphabetically between them. E. g. `place-items` after `align-items` with `grid-area` in the same rule
+* Sass variables, properties with interpolation, `@if`, `@include`, `@content`, etc. stay in place, and nothing is moved across them, unless they are listed in `order`. See [Sass logic](README.md#sass-logic) in the readme
 
 ## 11.0.0
 
