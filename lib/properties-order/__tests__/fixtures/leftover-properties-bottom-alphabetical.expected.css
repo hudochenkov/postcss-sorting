@@ -17,3 +17,11 @@ c {
 	leftover: yay;
 	top: 0;
 }
+d {
+	z-index: 4;
+	grid-area: main;
+	left: 0;
+	place-items: center;
+	align-items: start;
+	top: 0;
+}
