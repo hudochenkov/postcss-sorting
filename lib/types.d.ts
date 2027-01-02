@@ -103,22 +103,15 @@ export type PropertyOrderData = {
 
 export type ExpectedPropertiesOrder = Record<string, PropertyOrderData>;
 
-type PropertyDataBase = {
+export type DeclarationData = {
+	name: string;
+	hasVendorPrefix: boolean;
 	unprefixedName: string;
 	orderData: PropertyOrderData | undefined;
 	initialIndex: number;
 	unspecifiedPropertiesPosition: UnspecifiedPropertiesPositionOption;
-};
-
-export type DeclarationData = PropertyDataBase & {
-	name: string;
-	hasVendorPrefix: boolean;
 	node: Declaration;
+	/** Comments attached to the declaration, moved together with it */
+	commentsBefore: Comment[];
+	commentsAfter: Comment[];
 };
-
-/** Comment attached to a declaration, shares the declaration's sorting data */
-export type CommentData = PropertyDataBase & {
-	node: Comment;
-};
-
-export type PropertyData = DeclarationData | CommentData;

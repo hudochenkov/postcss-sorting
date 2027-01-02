@@ -87,3 +87,12 @@ div {
 	/* block before 4 */
 	display: block; /* block next 1 */ /* block next 2 */ /* block next 3 */ /* block next 4 */
 }
+div {
+	-webkit-transform: none;
+	transform: none; /* after unprefixed */
+}
+div {
+	/* before prefixed */
+	-webkit-transform: none;
+	transform: none;
+}

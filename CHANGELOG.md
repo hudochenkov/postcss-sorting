@@ -2,6 +2,10 @@
 All notable changes to this project will be documented in this file.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+* Fixed `properties-order`: prefixed properties weren't placed before the unprefixed one if one of them had a comment
+
 ## 11.0.0
 
 * Updated shorthand data with new properties, and fixed some incorrect shorthands
