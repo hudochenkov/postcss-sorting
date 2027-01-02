@@ -75,3 +75,12 @@ div {
 	position: absolute;
 	top: 0;
 }
+div {
+	-webkit-transform: none;
+	transform: none; /* after unprefixed */
+}
+div {
+	/* before prefixed */
+	-webkit-transform: none;
+	transform: none;
+}

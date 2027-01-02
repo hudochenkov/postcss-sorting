@@ -75,3 +75,12 @@ div {
 	/* upline comment 4 */
 	font-style: italic;
 }
+div {
+	transform: none; /* after unprefixed */
+	-webkit-transform: none;
+}
+div {
+	transform: none;
+	/* before prefixed */
+	-webkit-transform: none;
+}

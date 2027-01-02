@@ -4,6 +4,7 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ## Unreleased
 
+* Fixed `properties-order`: prefixed properties weren't placed before the unprefixed one if one of them had a comment
 * Sass variables, properties with interpolation, `@if`, `@include`, `@content`, etc. stay in place, and nothing is moved across them, unless they are listed in `order`. See [Sass logic](README.md#sass-logic) in the readme
 
 ## 11.0.0
