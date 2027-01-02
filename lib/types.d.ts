@@ -109,6 +109,8 @@ export type DeclarationData = {
 	unprefixedName: string;
 	orderData: PropertyOrderData | undefined;
 	initialIndex: number;
+	/** Position among the properties that are sorted alphabetically. Set right before sorting */
+	alphabeticalIndex: number;
 	unspecifiedPropertiesPosition: UnspecifiedPropertiesPositionOption;
 	node: Declaration;
 	/** Comments attached to the declaration, moved together with it */
